@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Kyrgyzstan — Geography, Language & People</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'DM Sans', sans-serif; }
+    .display-font { font-family: 'Playfair Display', serif; }
+    .nav-link { transition: all 0.2s ease; }
+    .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card-hover:hover { transform: translateY(-4px); box-shadow: 0 16px 32px rgba(0,0,0,0.12); }
+    .parallax-hero {
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/b/b1/Central_Tian_Shan_mountains.jpg');
+      background-size: cover;
+      background-position: center 30%;
+      background-attachment: fixed;
+    }
+  </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-stone-900/90 backdrop-blur-sm">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="display-font text-white text-xl font-bold tracking-wide">
+        <span class="text-amber-400">KG</span> Kyrgyzstan
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium tracking-widest uppercase text-stone-300">
+        <a href="index.html" class="nav-link hover:text-amber-400">Home</a>
+        <a href="about.html" class="nav-link text-amber-400">About</a>
+        <a href="places.html" class="nav-link hover:text-amber-400">Top Places</a>
+        <a href="culture.html" class="nav-link hover:text-amber-400">Culture</a>
+      </div>
+      <button id="menu-toggle" class="md:hidden text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-stone-800 px-6 pb-4">
+      <div class="flex flex-col gap-4 text-sm font-medium tracking-widest uppercase text-stone-300 pt-2">
+        <a href="index.html" class="hover:text-amber-400">Home</a>
+        <a href="about.html" class="hover:text-amber-400">About</a>
+        <a href="places.html" class="hover:text-amber-400">Top Places</a>
+        <a href="culture.html" class="hover:text-amber-400">Culture</a>
+      </div>
+    </div>
+  </nav>
+
+ 
+  <section class="parallax-hero relative h-64 md:h-80 flex items-end">
+    <div class="absolute inset-0 bg-gradient-to-t from-stone-900 via-stone-900/50 to-transparent"></div>
+    <div class="relative z-10 max-w-6xl mx-auto px-6 pb-10 w-full">
+      <p class="text-amber-400 tracking-[0.3em] uppercase text-xs font-medium mb-2">Discover</p>
+      <h1 class="display-font text-4xl md:text-6xl font-black text-white">About Kyrgyzstan</h1>
+    </div>
+  </section>
+
+
+  <div class="bg-stone-100 border-b border-stone-200 px-6 py-3">
+    <div class="max-w-6xl mx-auto text-xs text-stone-400 flex gap-2 uppercase tracking-wider">
+      <a href="index.html" class="hover:text-amber-600">Home</a>
+      <span>/</span>
+      <span class="text-stone-600">About</span>
+    </div>
+  </div>
+
+ 
+  <section class="py-16 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid md:grid-cols-3 gap-8 mb-16">
+        <div class="md:col-span-2">
+          <p class="text-amber-600 tracking-[0.2em] uppercase text-xs font-semibold mb-3">Overview</p>
+          <h2 class="display-font text-3xl font-bold text-stone-900 mb-5">The Pearl of Central Asia</h2>
+          <p class="text-stone-600 leading-relaxed mb-4">
+            Kyrgyzstan, officially the Kyrgyz Republic, is a sovereign state in Central Asia, bordered by Kazakhstan to the north, 
+            China to the east, Tajikistan to the south, and Uzbekistan to the west. It declared independence from the Soviet Union 
+            on August 31, 1991.
+          </p>
+          <p class="text-stone-600 leading-relaxed mb-4">
+            The capital and largest city is <strong class="text-stone-800">Bishkek</strong> (formerly Frunze), situated in the north. 
+            Other important cities include Osh — the second-largest city and a historic Silk Road trading center — and Jalal-Abad.
+          </p>
+          <p class="text-stone-600 leading-relaxed">
+            Despite being a relatively small nation, Kyrgyzstan stands out for its stunning mountain landscapes, ancient nomadic traditions, 
+            and warm, hospitable people. It remains one of the most authentic and unspoiled travel destinations in the world.
+          </p>
+        </div>
+        <div class="bg-stone-900 rounded-2xl p-6 text-white">
+          <h3 class="display-font text-lg font-bold text-amber-400 mb-4 uppercase tracking-wide">Quick Facts</h3>
+          <ul class="space-y-3 text-sm">
+            <li class="flex justify-between border-b border-stone-700 pb-3">
+              <span class="text-stone-400">Capital</span>
+              <span class="font-semibold">Bishkek</span>
+            </li>
+            <li class="flex justify-between border-b border-stone-700 pb-3">
+              <span class="text-stone-400">Population</span>
+              <span class="font-semibold">~7.5 million</span>
+            </li>
+            <li class="flex justify-between border-b border-stone-700 pb-3">
+              <span class="text-stone-400">Area</span>
+              <span class="font-semibold">199,951 km²</span>
+            </li>
+            <li class="flex justify-between border-b border-stone-700 pb-3">
+              <span class="text-stone-400">Currency</span>
+              <span class="font-semibold">Kyrgyzstani Som</span>
+            </li>
+            <li class="flex justify-between border-b border-stone-700 pb-3">
+              <span class="text-stone-400">Time Zone</span>
+              <span class="font-semibold">UTC+6</span>
+            </li>
+            <li class="flex justify-between">
+              <span class="text-stone-400">Independence</span>
+              <span class="font-semibold">Aug 31, 1991</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="py-16 px-6 bg-stone-100">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="text-amber-600 tracking-[0.2em] uppercase text-xs font-semibold mb-3">Terrain & Climate</p>
+        <h2 class="display-font text-3xl md:text-4xl font-bold text-stone-900">Geography</h2>
+      </div>
+      <div class="grid md:grid-cols-2 gap-10 items-center mb-12">
+        <img src="https://www.nasa.gov/wp-content/uploads/2023/03/iss061e006705.jpg" 
+             alt="Issyk-Kul from Space" class="rounded-2xl w-full h-64 object-cover shadow-lg" />
+        <div>
+          <h3 class="display-font text-2xl font-bold text-stone-900 mb-4">A Mountainous Land</h3>
+          <p class="text-stone-600 leading-relaxed mb-4">
+            Over 90% of Kyrgyzstan is covered by mountains, with the Tian Shan mountain range dominating the landscape. 
+            The highest peak, <strong class="text-stone-800">Jengish Chokusu (Peak Pobeda)</strong> at 7,439 m, sits on the border with China.
+          </p>
+          <p class="text-stone-600 leading-relaxed">
+            The country also has the spectacular <strong class="text-stone-800">Issyk-Kul Lake</strong> — one of the largest alpine lakes 
+            in the world and the second-largest saltwater lake globally, never freezing despite its altitude of 1,607 m.
+          </p>
+        </div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="card-hover bg-white rounded-xl p-6 shadow-sm">
+          <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-4.5-8.5A5 5 0 003 15z"/>
+            </svg>
+          </div>
+          <h4 class="font-bold text-stone-900 mb-2">Major Lakes</h4>
+          <p class="text-stone-500 text-sm leading-relaxed">Issyk-Kul (the "Hot Lake"), Song Kol, and Toktogul Reservoir are key water bodies. Issyk-Kul is 182 km long and 60 km wide.</p>
+        </div>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-sm">
+          <div class="w-10 h-10 bg-emerald-100 rounded-full flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+            </svg>
+          </div>
+          <h4 class="font-bold text-stone-900 mb-2">Mountain Ranges</h4>
+          <p class="text-stone-500 text-sm leading-relaxed">The Tian Shan, Pamir-Alay, and Alatau ranges crisscross the country, creating dramatic valleys, glaciers, and alpine meadows.</p>
+        </div>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-sm">
+          <div class="w-10 h-10 bg-amber-100 rounded-full flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-amber-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m8.66-10h-1M4.34 12H3m15.07 6.07l-.71-.71M6.34 6.34l-.71-.71m12.73 0l-.71.71M6.34 17.66l-.71.71"/>
+            </svg>
+          </div>
+          <h4 class="font-bold text-stone-900 mb-2">Climate</h4>
+          <p class="text-stone-500 text-sm leading-relaxed">Continental and semi-arid, with cold winters and warm summers. Mountain valleys can receive heavy snow, while the Fergana Valley is warm year-round.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="py-16 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="text-amber-600 tracking-[0.2em] uppercase text-xs font-semibold mb-3">Communication</p>
+        <h2 class="display-font text-3xl md:text-4xl font-bold text-stone-900">Languages</h2>
+      </div>
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <div class="bg-amber-50 border-l-4 border-amber-500 p-6 rounded-r-xl mb-6">
+            <h3 class="font-bold text-stone-900 text-lg mb-2">🗣 Kyrgyz — Official Language</h3>
+            <p class="text-stone-600 text-sm leading-relaxed">
+              Kyrgyz is a Turkic language belonging to the Kypchak branch. It is spoken natively by around 71% of the population. 
+              The script was changed from Arabic to Latin in 1928, then to Cyrillic in 1940, which is still used today.
+            </p>
+          </div>
+          <div class="bg-blue-50 border-l-4 border-blue-500 p-6 rounded-r-xl mb-6">
+            <h3 class="font-bold text-stone-900 text-lg mb-2">🗣 Russian — Co-Official Language</h3>
+            <p class="text-stone-600 text-sm leading-relaxed">
+              Russian holds co-official status and is widely used in government, business, education, and daily life — particularly 
+              in urban areas and Bishkek. About 9% of the population speaks Russian as their first language.
+            </p>
+          </div>
+          <div class="bg-stone-50 border-l-4 border-stone-400 p-6 rounded-r-xl">
+            <h3 class="font-bold text-stone-900 text-lg mb-2">Other Languages</h3>
+            <p class="text-stone-600 text-sm leading-relaxed">
+              Uzbek is spoken in the Fergana Valley region by the Uzbek minority. English is increasingly taught in schools 
+              and spoken in the tourism sector in major cities.
+            </p>
+          </div>
+        </div>
+        <div class="bg-stone-900 rounded-2xl p-8 text-white">
+          <h3 class="display-font text-xl font-bold text-amber-400 mb-6">Useful Kyrgyz Phrases</h3>
+          <div class="space-y-4">
+            <div class="flex justify-between items-center border-b border-stone-700 pb-3">
+              <span class="text-stone-400 text-sm">Hello</span>
+              <div class="text-right">
+                <p class="font-bold">Салам</p>
+                <p class="text-stone-400 text-xs italic">Salam</p>
+              </div>
+            </div>
+            <div class="flex justify-between items-center border-b border-stone-700 pb-3">
+              <span class="text-stone-400 text-sm">Thank you</span>
+              <div class="text-right">
+                <p class="font-bold">Рахмат</p>
+                <p class="text-stone-400 text-xs italic">Rakhmat</p>
+              </div>
+            </div>
+            <div class="flex justify-between items-center border-b border-stone-700 pb-3">
+              <span class="text-stone-400 text-sm">Welcome</span>
+              <div class="text-right">
+                <p class="font-bold">Кош келдиңиз</p>
+                <p class="text-stone-400 text-xs italic">Kosh keldiniz</p>
+              </div>
+            </div>
+            <div class="flex justify-between items-center border-b border-stone-700 pb-3">
+              <span class="text-stone-400 text-sm">How much?</span>
+              <div class="text-right">
+                <p class="font-bold">Канча турат?</p>
+                <p class="text-stone-400 text-xs italic">Kancha turat?</p>
+              </div>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-stone-400 text-sm">Goodbye</span>
+              <div class="text-right">
+                <p class="font-bold">Кош болуңуз</p>
+                <p class="text-stone-400 text-xs italic">Kosh bolunuz</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="py-16 px-6 bg-stone-900 text-white">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="text-amber-400 tracking-[0.2em] uppercase text-xs font-semibold mb-3">Adventure Awaits</p>
+        <h2 class="display-font text-3xl md:text-4xl font-bold">Leisure Activities</h2>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-stone-800 rounded-xl p-6 hover:bg-stone-700 transition-colors">
+          <div class="text-4xl mb-4">🏔️</div>
+          <h4 class="font-bold mb-2">Trekking & Hiking</h4>
+          <p class="text-stone-400 text-sm leading-relaxed">World-class trails through the Tian Shan, including the famous Ala-Archa National Park near Bishkek.</p>
+        </div>
+        <div class="bg-stone-800 rounded-xl p-6 hover:bg-stone-700 transition-colors">
+          <div class="text-4xl mb-4">🐴</div>
+          <h4 class="font-bold mb-2">Horse Riding</h4>
+          <p class="text-stone-400 text-sm leading-relaxed">Explore the steppes and mountains on horseback, just as the nomads have done for thousands of years.</p>
+        </div>
+        <div class="bg-stone-800 rounded-xl p-6 hover:bg-stone-700 transition-colors">
+          <div class="text-4xl mb-4">🎿</div>
+          <h4 class="font-bold mb-2">Skiing & Winter Sports</h4>
+          <p class="text-stone-400 text-sm leading-relaxed">Karakol and Bishkek offer fantastic skiing at a fraction of European prices during the snowy winter months.</p>
+        </div>
+        <div class="bg-stone-800 rounded-xl p-6 hover:bg-stone-700 transition-colors">
+          <div class="text-4xl mb-4">🦅</div>
+          <h4 class="font-bold mb-2">Eagle Hunting</h4>
+          <p class="text-stone-400 text-sm leading-relaxed">Witness one of the world's most ancient hunting traditions, where trained golden eagles hunt alongside their masters.</p>
+        </div>
+        <div class="bg-stone-800 rounded-xl p-6 hover:bg-stone-700 transition-colors">
+          <div class="text-4xl mb-4">🏊</div>
+          <h4 class="font-bold mb-2">Lake Activities</h4>
+          <p class="text-stone-400 text-sm leading-relaxed">Swim, kayak, or sail on Issyk-Kul — the "Kyrgyz Riviera" — with beaches, resorts, and clear waters.</p>
+        </div>
+        <div class="bg-stone-800 rounded-xl p-6 hover:bg-stone-700 transition-colors">
+          <div class="text-4xl mb-4">🏕️</div>
+          <h4 class="font-bold mb-2">Yurt Camping</h4>
+          <p class="text-stone-400 text-sm leading-relaxed">Spend nights in traditional yurts in remote alpine meadows and stargaze under some of the clearest skies on Earth.</p>
+        </div>
+        <div class="bg-stone-800 rounded-xl p-6 hover:bg-stone-700 transition-colors">
+          <div class="text-4xl mb-4">🚵</div>
+          <h4 class="font-bold mb-2">Mountain Biking</h4>
+          <p class="text-stone-400 text-sm leading-relaxed">Challenging and rewarding routes through valleys and high passes for avid cyclists seeking adventure.</p>
+        </div>
+        <div class="bg-stone-800 rounded-xl p-6 hover:bg-stone-700 transition-colors">
+          <div class="text-4xl mb-4">🏹</div>
+          <h4 class="font-bold mb-2">World Nomad Games</h4>
+          <p class="text-stone-400 text-sm leading-relaxed">Attend the spectacular biennial festival celebrating traditional nomadic sports and arts from across Central Asia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <footer class="bg-stone-950 text-stone-500 py-10 px-6 text-center text-sm">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="display-font text-white text-lg"><span class="text-amber-400">KG</span> Kyrgyzstan</p>
+      <div class="flex gap-6 text-xs tracking-widest uppercase">
+        <a href="index.html" class="hover:text-amber-400 transition-colors">Home</a>
+        <a href="about.html" class="hover:text-amber-400 transition-colors">About</a>
+        <a href="places.html" class="hover:text-amber-400 transition-colors">Places</a>
+        <a href="culture.html" class="hover:text-amber-400 transition-colors">Culture</a>
+      </div>
+      <p class="text-xs">© 2026 Virtual Exploration Project</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menu-toggle').addEventListener('click', function() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

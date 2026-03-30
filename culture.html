@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Culture & Cuisine of Kyrgyzstan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'DM Sans', sans-serif; }
+    .display-font { font-family: 'Playfair Display', serif; }
+    .nav-link { transition: all 0.2s ease; }
+    .culture-hero {
+      background-image: url('https://nomads-life.com/wp-content/uploads/2024/02/Kyrgyz-Yurt-1.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+    .food-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .food-card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(0,0,0,0.12); }
+  </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+  
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-stone-900/90 backdrop-blur-sm">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="display-font text-white text-xl font-bold tracking-wide">
+        <span class="text-amber-400">KG</span> Kyrgyzstan
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium tracking-widest uppercase text-stone-300">
+        <a href="index.html" class="nav-link hover:text-amber-400">Home</a>
+        <a href="about.html" class="nav-link hover:text-amber-400">About</a>
+        <a href="places.html" class="nav-link hover:text-amber-400">Top Places</a>
+        <a href="culture.html" class="nav-link text-amber-400">Culture</a>
+      </div>
+      <button id="menu-toggle" class="md:hidden text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-stone-800 px-6 pb-4">
+      <div class="flex flex-col gap-4 text-sm font-medium tracking-widest uppercase text-stone-300 pt-2">
+        <a href="index.html" class="hover:text-amber-400">Home</a>
+        <a href="about.html" class="hover:text-amber-400">About</a>
+        <a href="places.html" class="hover:text-amber-400">Top Places</a>
+        <a href="culture.html" class="hover:text-amber-400">Culture</a>
+      </div>
+    </div>
+  </nav>
+
+ 
+  <section class="culture-hero relative h-64 md:h-80 flex items-end">
+    <div class="absolute inset-0 bg-gradient-to-t from-stone-900 via-stone-900/50 to-transparent"></div>
+    <div class="relative z-10 max-w-6xl mx-auto px-6 pb-10 w-full">
+      <p class="text-amber-400 tracking-[0.3em] uppercase text-xs font-medium mb-2">Traditions & Flavors</p>
+      <h1 class="display-font text-4xl md:text-6xl font-black text-white">Culture & Cuisine</h1>
+    </div>
+  </section>
+
+ 
+  <div class="bg-stone-100 border-b border-stone-200 px-6 py-3">
+    <div class="max-w-6xl mx-auto text-xs text-stone-400 flex gap-2 uppercase tracking-wider">
+      <a href="index.html" class="hover:text-amber-600">Home</a>
+      <span>/</span>
+      <span class="text-stone-600">Culture</span>
+    </div>
+  </div>
+
+ 
+  <section class="py-16 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-14 items-center">
+        <div>
+          <p class="text-amber-600 tracking-[0.2em] uppercase text-xs font-semibold mb-3">Heritage</p>
+          <h2 class="display-font text-3xl md:text-4xl font-bold text-stone-900 mb-5">A Culture Born on Horseback</h2>
+          <p class="text-stone-600 leading-relaxed mb-4">
+            Kyrgyz culture is deeply rooted in nomadic traditions that date back thousands of years. The Kyrgyz people 
+            have historically been semi-nomadic, migrating with their herds between lowland winter pastures and high 
+            alpine jailoos (summer pastures) during warmer months.
+          </p>
+          <p class="text-stone-600 leading-relaxed mb-4">
+            Central to Kyrgyz identity is the <strong class="text-stone-800">Manas Epic</strong> — the world's longest 
+            oral epic poem, telling the story of the legendary hero Manas and his descendants. It spans over 500,000 lines 
+            and is performed by skilled storytellers called "Manaschi."
+          </p>
+          <p class="text-stone-600 leading-relaxed">
+            Today, this culture blends ancient nomadic customs with Soviet-era influences and modern Central Asian identity, 
+            creating a society that is deeply proud of its heritage while embracing the future.
+          </p>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <img src="https://nomads-life.com/wp-content/uploads/2024/02/Kyrgyz-Yurt-1.jpg"
+               alt="Yurt" class="rounded-xl w-full h-40 object-cover" />
+          <img src="https://www.remotelands.com/travelogues/app/uploads/2019/01/Nursultan-with-eagle-and-Taigon-2.jpg"
+               alt="Eagle Hunter" class="rounded-xl w-full h-40 object-cover" />
+          <img src="https://en.archive.kabar.kg/site/assets/files/43451/img_5706.730x0.jpg"
+               alt="Shyrdak felt rug" class="rounded-xl w-full h-40 object-cover" />
+          <img src="https://www.ecieco.org/Content/media/image/2025/10/WhatsApp%20Image%202025-10-24%20at%2020.52.51_10737.jpeg"
+               alt="Kok-Boru game" class="rounded-xl w-full h-40 object-cover" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="py-16 px-6 bg-stone-900 text-white">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="text-amber-400 tracking-[0.2em] uppercase text-xs font-semibold mb-3">Traditions</p>
+        <h2 class="display-font text-3xl md:text-4xl font-bold">Pillars of Kyrgyz Culture</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-stone-800 rounded-2xl p-7">
+          <div class="text-5xl mb-4">🏠</div>
+          <h3 class="display-font text-xl font-bold mb-3 text-amber-400">The Yurt</h3>
+          <p class="text-stone-400 leading-relaxed text-sm">
+            The yurt (boz üy) is the iconic portable dwelling of the Kyrgyz nomad. It can be assembled in under an hour 
+            and its circular design represents the cosmos. The ornate tunduk (circular crown) at the top is even 
+            featured on the national flag. Many families still use yurts in summer pastures today.
+          </p>
+        </div>
+        <div class="bg-stone-800 rounded-2xl p-7">
+          <div class="text-5xl mb-4">🦅</div>
+          <h3 class="display-font text-xl font-bold mb-3 text-amber-400">Eagle Hunting</h3>
+          <p class="text-stone-400 leading-relaxed text-sm">
+            Berkutchi — the art of hunting with trained golden eagles — is a tradition over 2,000 years old. 
+            Eagles are captured as chicks, trained over years, and used to hunt foxes, rabbits, and even wolves. 
+            The annual World Nomad Games celebrate this and other nomadic traditions.
+          </p>
+        </div>
+        <div class="bg-stone-800 rounded-2xl p-7">
+          <div class="text-5xl mb-4">🎨</div>
+          <h3 class="display-font text-xl font-bold mb-3 text-amber-400">Felt Crafts (Shyrdak)</h3>
+          <p class="text-stone-400 leading-relaxed text-sm">
+            Kyrgyz women are masters of felt-making. The shyrdak — a colorful felt rug with intricate geometric 
+            patterns — is a UNESCO-recognized craft. Each pattern carries symbolic meaning, from horns and mountains 
+            to birds and cosmological symbols. They decorate yurt interiors and make beautiful souvenirs.
+          </p>
+        </div>
+        <div class="bg-stone-800 rounded-2xl p-7">
+          <div class="text-5xl mb-4">🐎</div>
+          <h3 class="display-font text-xl font-bold mb-3 text-amber-400">Kok-Boru</h3>
+          <p class="text-stone-400 leading-relaxed text-sm">
+            The national sport of Kyrgyzstan, kok-boru (also known as buzkashi) is a wild horse game where teams 
+            compete to carry a goat carcass and throw it into the opposing team's goal. It's spectacular, chaotic, 
+            and a thrilling expression of Kyrgyz equestrian culture.
+          </p>
+        </div>
+        <div class="bg-stone-800 rounded-2xl p-7">
+          <div class="text-5xl mb-4">📖</div>
+          <h3 class="display-font text-xl font-bold mb-3 text-amber-400">The Manas Epic</h3>
+          <p class="text-stone-400 leading-relaxed text-sm">
+            The Epic of Manas is the centerpiece of Kyrgyz literary and oral tradition. Recited by Manaschi storytellers 
+            from memory, it chronicles the adventures of the hero Manas across three generations. It remains a living 
+            tradition and source of national pride, with Manaschi performing at festivals across the country.
+          </p>
+        </div>
+        <div class="bg-stone-800 rounded-2xl p-7">
+          <div class="text-5xl mb-4">🎵</div>
+          <h3 class="display-font text-xl font-bold mb-3 text-amber-400">Music & the Komuz</h3>
+          <p class="text-stone-400 leading-relaxed text-sm">
+            The komuz, a three-stringed lute, is the soul of Kyrgyz music. Played since ancient times, it produces 
+            hauntingly beautiful melodies evoking the wind across the steppe. The art of playing komuz and the 
+            overtone singing style called "kylkyoboz" are cherished cultural inheritances.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="food" class="py-16 px-6 bg-stone-50">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="text-amber-600 tracking-[0.2em] uppercase text-xs font-semibold mb-3">Gastronomy</p>
+        <h2 class="display-font text-3xl md:text-4xl font-bold text-stone-900">Famous Delicacies</h2>
+        <p class="text-stone-500 mt-3 max-w-xl mx-auto">Kyrgyz cuisine is hearty, simple, and rooted in pastoral life — 
+        built around meat, dairy, and bread from centuries of nomadic tradition.</p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+        <div class="food-card bg-white rounded-2xl overflow-hidden shadow-sm border border-stone-100">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Beshbarmak%2C_national_dish_%283991850909%29.jpg" 
+               alt="Beshbarmak" class="w-full h-44 object-cover" />
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-2">
+              <h3 class="display-font text-lg font-bold text-stone-900">Beshbarmak</h3>
+              <span class="bg-amber-100 text-amber-700 text-xs px-2 py-0.5 rounded-full font-medium">National Dish</span>
+            </div>
+            <p class="text-stone-500 text-sm leading-relaxed">
+              The quintessential Kyrgyz dish — "besh barmak" means "five fingers" because it is eaten by hand. 
+              Boiled lamb or horse meat served over wide noodles in a rich broth. Served at every major celebration and family gathering.
+            </p>
+          </div>
+        </div>
+
+       
+        <div class="food-card bg-white rounded-2xl overflow-hidden shadow-sm border border-stone-100">
+          <img src="https://video.cgtn.com/news/3567444e7a55444e3155544f30417a4e78556a4e31457a6333566d54/video/883532e4a37b43a9b34183a553674f19/883532e4a37b43a9b34183a553674f19.jpg" 
+               alt="Kumis" class="w-full h-44 object-cover" />
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-2">
+              <h3 class="display-font text-lg font-bold text-stone-900">Kumis</h3>
+              <span class="bg-stone-100 text-stone-600 text-xs px-2 py-0.5 rounded-full font-medium">Drink</span>
+            </div>
+            <p class="text-stone-500 text-sm leading-relaxed">
+              Fermented mare's milk — slightly sour, mildly alcoholic, and a prized nomadic beverage. Offered to honored guests, 
+              kumis is believed to have health benefits and is an inseparable part of Kyrgyz hospitality culture.
+            </p>
+          </div>
+        </div>
+
+      
+        <div class="food-card bg-white rounded-2xl overflow-hidden shadow-sm border border-stone-100">
+          <img src="https://www.friendsofkyrgyzstan.org/assets/images/2020/08/cooking-kyrgyz-samsa.jpg" 
+               alt="Samsa" class="w-full h-44 object-cover" />
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-2">
+              <h3 class="display-font text-lg font-bold text-stone-900">Samsa</h3>
+              <span class="bg-orange-100 text-orange-700 text-xs px-2 py-0.5 rounded-full font-medium">Street Food</span>
+            </div>
+            <p class="text-stone-500 text-sm leading-relaxed">
+              Flaky baked pastries stuffed with minced lamb, onion, and cumin — cooked in a traditional clay tandoor oven. 
+              Found at every bazaar and street corner, samsa is the beloved fast food of Central Asia.
+            </p>
+          </div>
+        </div>
+
+        
+        <div class="food-card bg-white rounded-2xl overflow-hidden shadow-sm border border-stone-100">
+          <img src="https://foreignfork.com/wp-content/uploads/2023/11/Lagman-FEATURE.jpg" 
+               alt="Lagman" class="w-full h-44 object-cover" />
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-2">
+              <h3 class="display-font text-lg font-bold text-stone-900">Lagman</h3>
+              <span class="bg-red-100 text-red-700 text-xs px-2 py-0.5 rounded-full font-medium">Noodle Dish</span>
+            </div>
+            <p class="text-stone-500 text-sm leading-relaxed">
+              Hand-pulled noodles served in a spiced meat and vegetable sauce — a Silk Road classic with Chinese and 
+              Uyghur influences. Lagman is found all across Central Asia but has its own distinct Kyrgyz character.
+            </p>
+          </div>
+        </div>
+
+     
+        <div class="food-card bg-white rounded-2xl overflow-hidden shadow-sm border border-stone-100">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Shashlik.jpg" 
+               alt="Shashlik" class="w-full h-44 object-cover" />
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-2">
+              <h3 class="display-font text-lg font-bold text-stone-900">Shashlik</h3>
+              <span class="bg-rose-100 text-rose-700 text-xs px-2 py-0.5 rounded-full font-medium">BBQ</span>
+            </div>
+            <p class="text-stone-500 text-sm leading-relaxed">
+              Marinated meat skewers grilled over charcoal. Found at every market and roadside stall, shashlik — 
+              usually lamb, beef, or chicken — is a beloved meal enjoyed with fresh flatbread and raw onion.
+            </p>
+          </div>
+        </div>
+
+      
+        <div class="food-card bg-white rounded-2xl overflow-hidden shadow-sm border border-stone-100">
+          <img src="https://nomads-life.com/wp-content/uploads/2024/12/Boorsok.-.webp" 
+               alt="Boorsok" class="w-full h-44 object-cover" />
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-2">
+              <h3 class="display-font text-lg font-bold text-stone-900">Boorsok</h3>
+              <span class="bg-yellow-100 text-yellow-700 text-xs px-2 py-0.5 rounded-full font-medium">Bread</span>
+            </div>
+            <p class="text-stone-500 text-sm leading-relaxed">
+              Deep-fried dough pillows — light, golden, and slightly sweet. Boorsok are the traditional bread of nomads, 
+              cooked in animal fat and piled high at celebrations. They are often piled on a plate and shared communally.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="py-16 px-6 bg-stone-100">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Osh_03-2016_img02_Sulayman_Mountain.jpg/1280px-Osh_03-2016_img02_Sulayman_Mountain.jpg"
+           alt="Sulayman Mountain" class="rounded-2xl h-64 w-full object-cover shadow-lg" />
+      <div>
+        <p class="text-amber-600 tracking-[0.2em] uppercase text-xs font-semibold mb-3">Faith & Society</p>
+        <h2 class="display-font text-3xl font-bold text-stone-900 mb-4">Religion & Way of Life</h2>
+        <p class="text-stone-600 leading-relaxed mb-4">
+          Around 75–80% of Kyrgyzstan's population identifies as Muslim, following a moderate Sunni tradition 
+          that has been blended with ancient Tengri shamanism and nomadic customs for centuries. Islam arrived 
+          via the Silk Road and coexists with pre-Islamic animist beliefs.
+        </p>
+        <p class="text-stone-600 leading-relaxed">
+          Kyrgyz society places enormous importance on hospitality (konokchuluk). Guests are treated with great 
+          honor — offered the best food and sleeping arrangements — and it would be considered deeply rude to turn 
+          a visitor away without offering at minimum a cup of tea.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer class="bg-stone-950 text-stone-500 py-10 px-6 text-center text-sm">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="display-font text-white text-lg"><span class="text-amber-400">KG</span> Kyrgyzstan</p>
+      <div class="flex gap-6 text-xs tracking-widest uppercase">
+        <a href="index.html" class="hover:text-amber-400 transition-colors">Home</a>
+        <a href="about.html" class="hover:text-amber-400 transition-colors">About</a>
+        <a href="places.html" class="hover:text-amber-400 transition-colors">Places</a>
+        <a href="culture.html" class="hover:text-amber-400 transition-colors">Culture</a>
+      </div>
+      <p class="text-xs">© 2026 Virtual Exploration Project</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menu-toggle').addEventListener('click', function() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

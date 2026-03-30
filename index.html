@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kyrgyzstan — Land of Celestial Mountains</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'DM Sans', sans-serif; }
+    .display-font { font-family: 'Playfair Display', serif; }
+    .hero-bg {
+      background-image: url('https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/85000/85918/iss042e295032_lrg.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+    .nav-link { transition: all 0.2s ease; }
+    .nav-link:hover { letter-spacing: 0.08em; }
+    .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card-hover:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+    @keyframes fadeUp { from { opacity:0; transform:translateY(30px); } to { opacity:1; transform:translateY(0); } }
+    .fade-up { animation: fadeUp 0.8s ease forwards; }
+    .fade-up-2 { animation: fadeUp 0.8s 0.2s ease forwards; opacity:0; }
+    .fade-up-3 { animation: fadeUp 0.8s 0.4s ease forwards; opacity:0; }
+    .fade-up-4 { animation: fadeUp 0.8s 0.6s ease forwards; opacity:0; }
+  </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+ 
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-stone-900/90 backdrop-blur-sm">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="display-font text-white text-xl font-bold tracking-wide">
+        <span class="text-amber-400">KG</span> Kyrgyzstan
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium tracking-widest uppercase text-stone-300">
+        <a href="index.html" class="nav-link text-amber-400">Home</a>
+        <a href="about.html" class="nav-link hover:text-amber-400">About</a>
+        <a href="places.html" class="nav-link hover:text-amber-400">Top Places</a>
+        <a href="culture.html" class="nav-link hover:text-amber-400">Culture</a>
+      </div>
+      
+      <button id="menu-toggle" class="md:hidden text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    
+    <div id="mobile-menu" class="hidden md:hidden bg-stone-800 px-6 pb-4">
+      <div class="flex flex-col gap-4 text-sm font-medium tracking-widest uppercase text-stone-300 pt-2">
+        <a href="index.html" class="hover:text-amber-400">Home</a>
+        <a href="about.html" class="hover:text-amber-400">About</a>
+        <a href="places.html" class="hover:text-amber-400">Top Places</a>
+        <a href="culture.html" class="hover:text-amber-400">Culture</a>
+      </div>
+    </div>
+  </nav>
+
+  
+  <section class="hero-bg relative h-screen flex items-center justify-center">
+    <div class="absolute inset-0 bg-gradient-to-b from-stone-900/60 via-stone-900/40 to-stone-900/80"></div>
+    <div class="relative z-10 text-center text-white px-6 max-w-4xl mx-auto">
+      <p class="fade-up text-amber-400 tracking-[0.3em] uppercase text-sm font-medium mb-4">Central Asia's Hidden Gem</p>
+      <h1 class="fade-up-2 display-font text-6xl md:text-8xl font-black leading-none mb-6">
+        Kyrgyzstan
+      </h1>
+      <p class="fade-up-3 text-xl md:text-2xl font-light text-stone-200 max-w-2xl mx-auto mb-10 leading-relaxed">
+        Land of Celestial Mountains, nomadic traditions, and breathtaking alpine beauty
+      </p>
+      <div class="fade-up-4 flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="places.html" class="bg-amber-500 hover:bg-amber-400 text-stone-900 font-semibold px-8 py-3 rounded-full transition-all tracking-wide text-sm uppercase">
+          Explore Top Places
+        </a>
+        <a href="about.html" class="border border-white/50 hover:border-white text-white px-8 py-3 rounded-full transition-all tracking-wide text-sm uppercase hover:bg-white/10">
+          Discover More
+        </a>
+      </div>
+    </div>
+  
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 text-white/60 text-xs tracking-widest uppercase flex flex-col items-center gap-2">
+      <span>Scroll</span>
+      <div class="w-px h-8 bg-white/40 animate-pulse"></div>
+    </div>
+  </section>
+
+  
+  <section class="bg-stone-900 text-white py-10">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div>
+          <p class="text-3xl font-bold display-font text-amber-400">199,951</p>
+          <p class="text-stone-400 text-sm mt-1 tracking-wide uppercase">km² Area</p>
+        </div>
+        <div>
+          <p class="text-3xl font-bold display-font text-amber-400">7.5M+</p>
+          <p class="text-stone-400 text-sm mt-1 tracking-wide uppercase">Population</p>
+        </div>
+        <div>
+          <p class="text-3xl font-bold display-font text-amber-400">7,439m</p>
+          <p class="text-stone-400 text-sm mt-1 tracking-wide uppercase">Highest Peak</p>
+        </div>
+        <div>
+          <p class="text-3xl font-bold display-font text-amber-400">1991</p>
+          <p class="text-stone-400 text-sm mt-1 tracking-wide uppercase">Independence</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <div>
+          <p class="text-amber-600 tracking-[0.2em] uppercase text-xs font-semibold mb-3">Welcome</p>
+          <h2 class="display-font text-4xl md:text-5xl font-bold text-stone-900 leading-tight mb-6">
+            A World Above<br/>the Clouds
+          </h2>
+          <p class="text-stone-600 leading-relaxed mb-6">
+            Nestled in the heart of Central Asia, Kyrgyzstan is a landlocked country of extraordinary natural beauty. 
+            With over 90% of its territory covered by mountains, it is known as the "Switzerland of Central Asia" — 
+            but with a wild, untamed character all its own.
+          </p>
+          <p class="text-stone-600 leading-relaxed mb-8">
+            From the shimmering waters of Issyk-Kul, one of the world's largest and deepest mountain lakes, 
+            to the ancient Silk Road cities and vast nomadic steppes, Kyrgyzstan offers an adventure unlike anywhere else on Earth.
+          </p>
+          <a href="about.html" class="inline-flex items-center gap-2 text-amber-600 font-semibold hover:gap-4 transition-all text-sm uppercase tracking-wide">
+            Learn More About Kyrgyzstan
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </a>
+        </div>
+        <div class="relative">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/45/Song-Köl.jpg" 
+               alt="Song Kol Lake" class="rounded-2xl w-full object-cover h-80 shadow-2xl" />
+          <div class="absolute -bottom-6 -left-6 bg-amber-500 text-stone-900 px-6 py-4 rounded-xl shadow-lg">
+            <p class="font-bold text-lg display-font">Song Kol Lake</p>
+            <p class="text-sm font-medium">3,016m above sea level</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="py-20 px-6 bg-stone-100">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-14">
+        <p class="text-amber-600 tracking-[0.2em] uppercase text-xs font-semibold mb-3">Discover</p>
+        <h2 class="display-font text-4xl font-bold text-stone-900">What Awaits You</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <a href="places.html" class="card-hover bg-white rounded-2xl overflow-hidden shadow-sm group">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Ala_archa.JPG" 
+               alt="Mountains" class="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-500" />
+          <div class="p-6">
+            <h3 class="display-font text-xl font-bold text-stone-900 mb-2">Stunning Landscapes</h3>
+            <p class="text-stone-500 text-sm leading-relaxed">Jagged peaks, alpine meadows, and glacial rivers that will leave you breathless.</p>
+          </div>
+        </a>
+        <a href="culture.html" class="card-hover bg-white rounded-2xl overflow-hidden shadow-sm group">
+          <img src="https://nomads-life.com/wp-content/uploads/2024/02/Kyrgyz-Yurt-1.jpg" 
+               alt="Yurt" class="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-500" />
+          <div class="p-6">
+            <h3 class="display-font text-xl font-bold text-stone-900 mb-2">Nomadic Heritage</h3>
+            <p class="text-stone-500 text-sm leading-relaxed">Experience the living traditions of yurt life, felt-making, and eagle hunting.</p>
+          </div>
+        </a>
+        <a href="culture.html#food" class="card-hover bg-white rounded-2xl overflow-hidden shadow-sm group">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Kazakh_beshbarmak.jpg" 
+               alt="Food" class="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-500" />
+          <div class="p-6">
+            <h3 class="display-font text-xl font-bold text-stone-900 mb-2">Unique Cuisine</h3>
+            <p class="text-stone-500 text-sm leading-relaxed">Taste hearty Central Asian dishes — from beshbarmak to kumis and samsa.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="py-20 px-6 bg-stone-900 text-white text-center">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="display-font text-4xl md:text-5xl font-bold mb-6 leading-tight">
+        Ready to Explore the<br/><span class="text-amber-400">Celestial Mountains?</span>
+      </h2>
+      <p class="text-stone-400 mb-8 text-lg leading-relaxed">
+        Discover the five must-visit destinations that define the magic of Kyrgyzstan.
+      </p>
+      <a href="places.html" class="inline-block bg-amber-500 hover:bg-amber-400 text-stone-900 font-bold px-10 py-4 rounded-full transition-all text-sm uppercase tracking-widest">
+        See Top 5 Places
+      </a>
+    </div>
+  </section>
+
+  
+  <footer class="bg-stone-950 text-stone-500 py-10 px-6 text-center text-sm">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="display-font text-white text-lg"><span class="text-amber-400">KG</span> Kyrgyzstan</p>
+      <div class="flex gap-6 text-xs tracking-widest uppercase">
+        <a href="index.html" class="hover:text-amber-400 transition-colors">Home</a>
+        <a href="about.html" class="hover:text-amber-400 transition-colors">About</a>
+        <a href="places.html" class="hover:text-amber-400 transition-colors">Places</a>
+        <a href="culture.html" class="hover:text-amber-400 transition-colors">Culture</a>
+      </div>
+      <p class="text-xs">© 2026 Virtual Exploration Project</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menu-toggle').addEventListener('click', function() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
